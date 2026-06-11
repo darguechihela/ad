@@ -1,49 +1,50 @@
-
- {
-  "nom_client": "Hela Darguechi",
-  "num_tel": 25514525,
-  "num_facture": "FAC001",
-  "date_echeance": "05\/25\/2026",
-  "total": 450,
-  "statut": "NON_REGULARISE"
- },
- {
-  "nom_client": "Hela Darguechi",
-  "num_tel": 25514525,
-  "num_facture": "FAC002",
-  "date_echeance": "06\/14\/2026",
-  "total": 180,
-  "statut": "EN_ATTENTE"
- },
- {
-  "nom_client": "Hela Darguechi",
-  "num_tel": 25514525,
-  "num_facture": "FAC003",
-  "date_echeance": "05\/20\/2026",
-  "total": 320,
-  "statut": "PAYE"
- },
- {
-  "nom_client": "Imen Chakroun",
-  "num_tel": 53601508,
-  "num_facture": "FAC004",
-  "date_echeance": "05\/15\/2026",
-  "total": 780,
-  "statut": "NON_REGULARISE"
- },
- {
-  "nom_client": "Imen Chakroun",
-  "num_tel": 53601508,
-  "num_facture": "FAC005",
-  "date_echeance": "06\/19\/2026",
-  "total": 120,
-  "statut": "EN_ATTENTE"
- },
- {
-  "nom_client": "Imen Chakroun",
-  "num_tel": 53601508,
-  "num_facture": "FAC006",
-  "date_echeance": "05\/10\/2026",
-  "total": 250,
-  "statut": "PAYE"
- }
+[
+  {
+    "nom_client": "Hela Darguechi",
+    "num_tel": 25514525,
+    "num_facture": "FAC001",
+    "date_echeance": "05/25/2026",
+    "total": 450,
+    "statut": "NON_REGULARISE"
+  },
+  {
+    "nom_client": "Hela Darguechi",
+    "num_tel": 25514525,
+    "num_facture": "FAC002",
+    "date_echeance": "06/14/2026",
+    "total": 180,
+    "statut": "EN_ATTENTE"
+  },
+  {
+    "nom_client": "Hela Darguechi",
+    "num_tel": 25514525,
+    "num_facture": "FAC003",
+    "date_echeance": "05/20/2026",
+    "total": 320,
+    "statut": "PAYE"
+  },
+  {
+    "nom_client": "Imen Chakroun",
+    "num_tel": 53601508,
+    "num_facture": "FAC004",
+    "date_echeance": "05/15/2026",
+    "total": 780,
+    "statut": "NON_REGULARISE"
+  },
+  {
+    "nom_client": "Imen Chakroun",
+    "num_tel": 53601508,
+    "num_facture": "FAC005",
+    "date_echeance": "06/19/2026",
+    "total": 120,
+    "statut": "EN_ATTENTE"
+  },
+  {
+    "nom_client": "Imen Chakroun",
+    "num_tel": 53601508,
+    "num_facture": "FAC006",
+    "date_echeance": "05/10/2026",
+    "total": 250,
+    "statut": "PAYE"
+  }
+]
